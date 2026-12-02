@@ -1,0 +1,15 @@
+/* bottle.css — CSS-rendered product packaging + uploaded product images */
+.bottle { display: flex; flex-direction: column; align-items: center; font-family: 'Inter Tight', sans-serif; }
+.b-part { position: relative; overflow: hidden; flex: none; }
+.b-part > i { position: absolute; top: 0; bottom: 0; left: 26%; width: 8%; background: rgba(255, 255, 255, .35); filter: blur(1px); }
+.b-body { position: relative; overflow: hidden; flex: none; display: flex; align-items: center; justify-content: center; }
+.b-shine { position: absolute; top: 3%; bottom: 3%; left: 24%; width: 7%; filter: blur(1.5px); }
+.b-label { display: flex; flex-direction: column; align-items: center; text-align: center; width: 78%; position: relative; }
+.b-label .bn { font-family: 'Bodoni Moda', serif; line-height: 1.1; }
+.b-shadow { flex: none; background: radial-gradient(ellipse at center, rgba(var(--shadow-rgb), .38) 0%, rgba(var(--shadow-rgb), .12) 45%, rgba(var(--shadow-rgb), 0) 70%); }
+.b-refl { flex: none; opacity: .2; border-radius: 0 0 12px 12px; -webkit-mask-image: linear-gradient(180deg, rgba(0, 0, 0, .9), transparent); mask-image: linear-gradient(180deg, rgba(0, 0, 0, .9), transparent); filter: blur(1px); }
+:root[data-theme="dark"] .b-tone-black, :root[data-theme="dark"] .b-tone-graphite { box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .07); }
+
+/* uploaded product photo (replaces the CSS bottle when image_url is set) */
+.p-img { display: flex; flex-direction: column; align-items: center; }
+.p-img img { width: auto; max-width: 100%; object-fit: contain; filter: drop-shadow(0 18px 18px rgba(var(--shadow-rgb), .18)); -webkit-user-drag: none; user-select: none; }

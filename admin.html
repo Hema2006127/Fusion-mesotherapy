@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Admin — Fusion Mesotherapy</title>
+  <meta name="color-scheme" content="light dark">
+  <script>
+    (function () {
+      try {
+        var th = JSON.parse(localStorage.getItem('fm.theme') || 'null');
+        if (th === 'light' || th === 'dark') document.documentElement.setAttribute('data-theme', th);
+        var lg = JSON.parse(localStorage.getItem('fm.lang') || 'null');
+        if (lg === 'en') { document.documentElement.lang = 'en'; document.documentElement.dir = 'ltr'; }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Inter+Tight:wght@300;400;500;600&family=Amiri:wght@400;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout/header.css">
+  <link rel="stylesheet" href="assets/css/components/bottle.css">
+  <link rel="stylesheet" href="assets/css/admin/admin.css">
+</head>
+<body class="admin">
+  <div id="admin"></div>
+  <dialog id="amodal" class="amodal"></dialog>
+  <div id="atoast" class="atoast" role="status" aria-live="polite"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/demo-data.js"></script>
+  <!-- shared core -->
+  <script src="assets/js/core/utils.js"></script>
+  <script src="assets/js/core/db.js"></script>
+  <script src="assets/js/components/icons.js"></script>
+  <script src="assets/js/components/bottle.js"></script>
+  <!-- admin -->
+  <script src="assets/js/admin/admin-i18n.js"></script>
+  <script src="assets/js/admin/ui.js"></script>
+  <script src="assets/js/admin/sections/dashboard.js"></script>
+  <script src="assets/js/admin/sections/orders.js"></script>
+  <script src="assets/js/admin/sections/products.js"></script>
+  <script src="assets/js/admin/sections/categories.js"></script>
+  <script src="assets/js/admin/sections/zones.js"></script>
+  <script src="assets/js/admin/sections/content.js"></script>
+  <script src="assets/js/admin/sections/subscribers.js"></script>
+  <script src="assets/js/admin/sections/settings.js"></script>
+  <script src="assets/js/admin/app.js"></script>
+</body>
+</html>
